@@ -1,4 +1,4 @@
 Welcome to the roc wiki!
 
-# [[Editor Design Reference]]
-## [[Editor For Blind]]
+# [[Editor Design References]]
+## [[Editor 4 Blind]]
