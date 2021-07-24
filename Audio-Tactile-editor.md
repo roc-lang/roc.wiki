@@ -49,17 +49,6 @@ Ok, what will you do then?
 - Create or open Function
 - Search anything
 
-# Design considerations
-
-There is only one input, command or expression.
-There is only one output, text piped to `say` command.
-
-After each command user is either editing AST or moving trough it. 
-Besides `Tree` and a `Path` other pieces of state are clipboarded pieces of code, and pinned modules. 
- 
-Primary idea is to setup basic command-feedback loop. After that we should see to offer commands to a user that would fit given scenario, (scenario = AST + Path). 
-
-
 
 
 
