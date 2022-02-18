@@ -1,1 +1,1 @@
-Check out the Frequently Asked Questions [here](Frequently-Asked-Questions).
+Check out the [Frequently Asked Questions](Frequently-Asked-Questions).
