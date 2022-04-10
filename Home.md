@@ -1,1 +1,3 @@
-Check out the [Frequently Asked Questions](Frequently-Asked-Questions).
+View FAQ in project files
+
+
